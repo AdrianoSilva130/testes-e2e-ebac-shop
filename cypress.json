@@ -1,4 +1,11 @@
 {
   "baseUrl": "http://lojaebac.ebaconline.art.br/",
-  "reporter": "mochawesome"
+  "reporter": "@reportportal/agent-js-cypress",
+  "reporterOptions": {
+    "apiKey": "Token_O6NuMckVSNmbgHDhldwtaKGPGmJI_efOyqHoFaoNlH_7AcXLzheRELx-4hIdsmuF",
+    "endpoint": "https://your.reportportal.server/api/v2",
+    "project": "adrianosilva130_personal",
+    "launch": "Testes em Cypress",
+    "description": "Testes EBAC"
+  }
 }
